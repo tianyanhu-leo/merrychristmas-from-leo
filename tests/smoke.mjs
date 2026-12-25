@@ -268,7 +268,7 @@ try {
   // Uncapped combo + scientific notation from 100 upward.
   const fmt = await evaluate(
     `(async () => {
-      const m = await import('/js/ui/format.js');
+      const m = await import(new URL('js/ui/format.js', document.baseURI).href);
       return {
         c8: m.formatCombo(8), c99: m.formatCombo(99), c100: m.formatCombo(100), c1234: m.formatCombo(1234),
         s50500: m.formatScore(50500), s999999: m.formatScore(999999), s1000000: m.formatScore(1000000),
