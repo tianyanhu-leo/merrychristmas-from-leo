@@ -1,5 +1,8 @@
 # Christmas Fireworks · 圣诞烟花
 
+在线地址：<https://tianyanhu-leo.github.io/merrychristmas-from-leo/>（GitHub Pages，推送 `main` 自动部署）
+仓库：<https://github.com/tianyanhu-leo/merrychristmas-from-leo>
+
 跨平台圣诞烟花互动网页。纯静态前端：HTML + CSS + 原生 ES Modules，零依赖、零构建、零外部素材（图形与音频全部由代码生成）。
 
 ## 功能
