@@ -1,0 +1,90 @@
+:root {
+  --bg-0: #04060f;
+  --bg-1: #0b1132;
+  --bg-2: #1c2757;
+  --ink: #f6f1e4;
+  --ink-dim: rgba(246, 241, 228, 0.72);
+  --red: #e23b3b;
+  --gold: #ffc95c;
+  --green: #2f9e63;
+  --glass: rgba(12, 18, 42, 0.55);
+  --line: rgba(255, 255, 255, 0.14);
+  --font-sans: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --font-display: Georgia, "Times New Roman", "Songti SC", serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-0);
+  background-image: radial-gradient(130% 90% at 50% 105%, var(--bg-2) 0%, var(--bg-1) 42%, var(--bg-0) 100%);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+#snow-canvas {
+  z-index: 1;
+}
+
+#fx-canvas {
+  z-index: 2;
+}
+
+.scene {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  height: min(34vh, 320px);
+  pointer-events: none;
+}
+
+.scene svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.noscript {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 20;
+  margin: 0;
+  padding: 14px;
+  text-align: center;
+  background: #111a3d;
+  color: var(--ink);
+  font-size: 14px;
+}
